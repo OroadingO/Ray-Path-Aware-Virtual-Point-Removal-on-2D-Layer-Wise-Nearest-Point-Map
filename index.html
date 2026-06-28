@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="description" content="Ray-Path-Aware Virtual Point Removal on 2D Layer-Wise Nearest Point Map">
-  <meta name="keywords" content="LiDAR, Virtual Point Removal, Reflection, 3D Perception, ECCV 2026">
+  <meta name="keywords" content="LiDAR, Virtual Point Removal, Reflection, Virtual Point Removal, ECCV 2026">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ray-Path-Aware Virtual Point Removal</title>
   <link rel="stylesheet" href="style.css">
@@ -45,8 +45,11 @@
       </div>
     </header>
 
-    <section class="figure">
-      <img src="assets/teaser.jpg" alt="Teaser and method overview">
+    <section class="teaser">
+      <img src="assets/teaser.jpg" alt="Overview of the proposed virtual point removal framework">
+      <p class="caption">
+        Overview of the proposed ray-path-aware virtual point removal framework.
+      </p>
     </section>
 
     <section>
@@ -79,18 +82,35 @@
 
     <section>
       <h2>Method</h2>
+
+      <h3>Layer-Wise Nearest Point Map</h3>
       <div class="figure">
-        <img src="assets/teaser.jpg" alt="Method overview">
+        <img src="assets/layer_wise_nearest_point_map.jpg" alt="Illustration of the Layer-Wise Nearest Point Map">
       </div>
-      <p>
-        The proposed framework consists of Layer-Wise Nearest Mapping, Virtual Point Removal Network,
-        and Ray-Path-Aware Attention.
+      <p class="caption">
+        <strong>Illustration of the Layer-Wise Nearest Point Map.</strong>
+        (a) Overview of the mapping process. The top shows LiDAR returns from reflective and non-reflective rays,
+        and the bottom shows layer assignment based on distance in the proposed map.
+        (b) Reference RGB image.
+        (c–e) Results for the first, middle, and last layers. Yellow boxes denote non-reflective regions;
+        black boxes indicate reflective regions containing virtual points. Real and reflected points lie on the same layer in (c).
+      </p>
+
+      <h3>Ray-Path-Aware Attention</h3>
+      <div class="figure">
+        <img src="assets/ray_path_aware_attention.jpg" alt="Illustration of the proposed Ray-Path-Aware Attention">
+      </div>
+      <p class="caption">
+        <strong>Illustration of the proposed Ray-Path-Aware Attention.</strong>
+        (a) Diagram showing how the paths of incident LiDAR rays change upon reflection from a surface.
+        (b) Reflected ray trajectories.
+        (c) Attention regions along the reflected ray paths.
       </p>
     </section>
 
     <section>
       <h2>Results</h2>
-      <p class="coming-soon">Results will be updated soon.</p>
+      <p class="coming-soon">Quantitative and qualitative results will be updated soon.</p>
     </section>
 
     <section id="bibtex">
