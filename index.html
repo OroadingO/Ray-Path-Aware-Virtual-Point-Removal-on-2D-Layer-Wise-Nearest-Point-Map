@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="Ray-Path-Aware Virtual Point Removal on 2D Layer-Wise Nearest Point Map">
+  <meta name="keywords" content="LiDAR, Virtual Point Removal, Reflection, 3D Perception, ECCV 2026">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ray-Path-Aware Virtual Point Removal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="page">
+
+    <header class="header">
+      <h1>
+        Ray-Path-Aware Virtual Point Removal on<br>
+        2D Layer-Wise Nearest Point Map
+      </h1>
+
+      <p class="authors">
+        <a href="https://orcid.org/0009-0004-0706-6296">Dae Hyeon Jeon</a>
+        &nbsp;&nbsp;
+        <a href="https://orcid.org/0000-0002-3920-9608">Kyungdon Joo</a><sup>†</sup>
+        &nbsp;&nbsp;
+        <a href="https://orcid.org/0000-0003-2636-7444">Jae-Young Sim</a><sup>†</sup>
+      </p>
+
+      <p class="affiliation">
+        Ulsan National Institute of Science and Technology (UNIST), Republic of Korea
+      </p>
+
+      <p class="email">
+        {dhjeon, kyungdon, jysim}@unist.ac.kr<br>
+        <sup>†</sup> Corresponding authors
+      </p>
+
+      <p class="venue">ECCV 2026 Accepted</p>
+
+      <div class="links">
+        <span>Paper Coming Soon</span>
+        <span>Code Coming Soon</span>
+        <span>Video Coming Soon</span>
+        <a href="#bibtex">BibTeX</a>
+      </div>
+    </header>
+
+    <section class="figure">
+      <img src="assets/teaser.jpg" alt="Teaser and method overview">
+    </section>
+
+    <section>
+      <h2>Abstract</h2>
+      <p>
+        When LiDAR scans a scene with reflective materials, it often produces erroneous virtual points,
+        which resemble real structures and degrade downstream 3D perception. Conventional methods rely
+        on multi-stage pipelines that combine 3D surface reconstruction with heuristic symmetry detection,
+        making them highly sensitive to surface noise, reflection irregularities, and accumulated estimation
+        errors across stages.
+      </p>
+      <p>
+        To address this, we propose an end-to-end framework that reformulates virtual point removal as
+        ray-aligned geometric reasoning in the 2D equirectangular projection domain, eliminating the dependency
+        on explicit surface modeling. Specifically, we introduce a Layer-Wise Nearest Point Map, which organizes
+        multi-return LiDAR points by layer correspondence rather than fixed distance intervals, preserving
+        geometric continuity between real and reflected surfaces.
+      </p>
+      <p>
+        Building on this representation, we propose a Ray-Path-Aware Attention mechanism that constrains feature
+        aggregation along physically plausible reflection trajectories derived from surface normals and incident
+        ray directions. This physically guided attention enables the network to learn reflection-induced symmetry
+        between real and reflected regions without stage-wise surface estimation.
+      </p>
+      <p>
+        Extensive experiments on real-world LiDAR datasets demonstrate that our method achieves more accurate
+        and stable virtual point removal than prior symmetry-based approaches.
+      </p>
+    </section>
+
+    <section>
+      <h2>Method</h2>
+      <div class="figure">
+        <img src="assets/teaser.jpg" alt="Method overview">
+      </div>
+      <p>
+        The proposed framework consists of Layer-Wise Nearest Mapping, Virtual Point Removal Network,
+        and Ray-Path-Aware Attention.
+      </p>
+    </section>
+
+    <section>
+      <h2>Results</h2>
+      <p class="coming-soon">Results will be updated soon.</p>
+    </section>
+
+    <section id="bibtex">
+      <h2>BibTeX</h2>
+      <pre><code>@inproceedings{jeon2026raypath,
+  title     = {Ray-Path-Aware Virtual Point Removal on 2D Layer-Wise Nearest Point Map},
+  author    = {Jeon, Dae Hyeon and Joo, Kyungdon and Sim, Jae-Young},
+  booktitle = {European Conference on Computer Vision (ECCV)},
+  year      = {2026}
+}</code></pre>
+    </section>
+
+  </main>
+</body>
+</html>
